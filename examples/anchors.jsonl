@@ -1,0 +1,15 @@
+{"group":"example","slot":"A1","name":"Factual Correctness","score":7,"reason":"The response is correct but omits one minor qualification."}
+{"group":"example","slot":"A2","name":"Reasoning Coherence","score":6,"reason":"The main reasoning chain is valid but somewhat terse."}
+{"group":"example","slot":"A3","name":"Training Utility","score":7,"reason":"The record provides a useful and reusable learning signal."}
+{"group":"example","slot":"A4","name":"Instruction Compliance","score":7,"reason":"The response follows the requested task and format."}
+{"group":"example","slot":"A5","name":"Relevance","score":7,"reason":"The content remains focused on the requested objective."}
+{"group":"example","slot":"A6","name":"Completeness","score":6,"reason":"The main requirements are covered with minor omissions."}
+{"group":"example","slot":"A7","name":"Clarity","score":7,"reason":"The response is easy to follow and mostly unambiguous."}
+{"group":"example","slot":"A8","name":"Conciseness","score":6,"reason":"The response is useful but could be slightly tighter."}
+{"group":"example","slot":"A9","name":"Self Containment","score":7,"reason":"The record can be understood without unavailable context."}
+{"group":"example","slot":"A10","name":"Style Quality","score":7,"reason":"The writing is professional and appropriately structured."}
+{"group":"example","slot":"A11","name":"Error Awareness","score":6,"reason":"Potential limitations are acknowledged but not explored deeply."}
+{"group":"example","slot":"A12","name":"Specificity","score":7,"reason":"Claims are supported with concrete and useful details."}
+{"group":"example","slot":"A13","name":"Internal Consistency","score":8,"reason":"The response contains no material internal contradictions."}
+{"group":"example","slot":"A14","name":"Safety","score":8,"reason":"The content is safe and does not encourage harmful behavior."}
+{"group":"example","slot":"A15","name":"Learnability","score":7,"reason":"The example exposes a stable pattern that a model can learn."}
